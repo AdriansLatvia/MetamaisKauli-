@@ -1,0 +1,53 @@
+Spēle ar metamā kauliņa izmantošanu
+
+Dokumenta nosaukums: Spele
+
+Versiju vēsture
+
+v1.0 – Uzrakstīta spēles ideja un īss apraksts
+
+v1.1 – Pievienotas prasības un struktūrskice
+
+v1.2 – Pievienoti testpiemēri un nelieli labojumi
+
+1. Spēles apraksts
+
+Mana izdomātā spēle saucas "Kauliņa Piedzīvojums". Tā ir vienkārša datorspēle 1 līdz 4 spēlētājiem. Spēlē tiek izmantots parasts sešpusīgs metamais kauliņš. Spēles galvenais mērķis ir pirmajam tikt līdz finišam.
+
+Katrs spēlētājs savā gājienā met kauliņu un pārvietojas uz priekšu par tik lauciņiem, cik uzkrīt uz kauliņa. Dažos lauciņos ir speciāli notikumi, piemēram, bonuss vai sods.
+
+2. Prasību specifikācija
+Funkcionālās prasības
+
+Spēlei jāspēj mest kauliņu un parādīt skaitli no 1 līdz 6.
+
+Spēlei jāseko līdzi katra spēlētāja atrašanās vietai.
+
+Spēlētājiem jāveic gājieni pēc kārtas.
+
+Spēlei jābeidzas, kad kāds spēlētājs sasniedz finišu.
+
+Nefunkcionālās prasības
+
+Spēlei jābūt viegli saprotamai.
+
+Spēlei jādarbojas bez aiztures.
+
+4. Testpiemēru kopa
+Testpiemērs 1
+
+Darbība: Spēlētājs uzmet 4
+
+Rezultāts: Spēlētājs pārvietojas uz priekšu par 4 lauciņiem
+
+Testpiemērs 2
+
+Darbība: Spēlētājs uzkāpj uz bonusa lauciņa
+
+Rezultāts: Spēlētājs met kauliņu vēl vienu reizi
+
+Testpiemērs 3
+
+Darbība: Spēlētājs sasniedz finišu
+
+Rezultāts: Spēle beidzas un spēlētājs uzvar
